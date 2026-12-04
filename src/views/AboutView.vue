@@ -69,20 +69,18 @@
 
 <script>
 import SlothList from "../components/SlothList.vue"
+import sloths from "../mock-data.js"
+
 export default {
-  name: 'about-page',
+  name: 'AboutPage',
   components: {
     SlothList
   },
   data() {
     return {
+      sloths
     }
-  },
-  computed: {
-    sloths() {
-      return this.$root.$data.sloths;
-    }
-  },
+  }
 }
 </script>
 
