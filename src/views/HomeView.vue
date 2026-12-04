@@ -1,17 +1,16 @@
 <template>
   <div>
-    <HelloWorld msg="Welcome to the land of Sloths"/>
+    <SlothHero />
   </div>
 </template>
 
 <script>
-// @ is an alias to /src
-import HelloWorld from '@/components/HelloWorld.vue'
+import SlothHero from '@/components/SlothHero.vue'
 
 export default {
   name: 'HomeView',
   components: {
-    HelloWorld
+    SlothHero
   }
 }
 </script>

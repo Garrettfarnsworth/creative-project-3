@@ -1,7 +1,7 @@
 <template>
 	<main>
 		<section>
-			<div class="form-flex"> <img src="images/SlothIcon.svg" class="svgicon" alt="A sloth icon">
+			<div class="form-flex"> <img src="/images/SlothIcon.svg" class="svgicon" alt="A sloth icon">
 				<div>
 					<h4>Survey</h4>
 					<form action="">

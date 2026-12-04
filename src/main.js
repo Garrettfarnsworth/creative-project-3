@@ -1,16 +1,5 @@
-import Vue from 'vue'
+import { createApp } from 'vue'
 import App from './App.vue'
 import router from './router'
-import mock from './mock-data.js'
 
-Vue.config.productionTip = false
-
-let data = {
-  sloths: mock
-}
-
-new Vue({
-  router,
-  data,
-  render: h => h(App)
-}).$mount('#app')
+createApp(App).use(router).mount('#app')
